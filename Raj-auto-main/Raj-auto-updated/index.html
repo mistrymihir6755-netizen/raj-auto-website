@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAJ AUTO | Certified Pre-Owned Cars, Auto Financing & Insurance | Bardoli, Surat</title>
+  <meta name="description" content="RAJ AUTO in Bardoli, Surat offers certified used cars, new car deals, used & commercial vehicle loans with easy documentation, and multi-partner insurance. 5000+ satisfied customers. Call +91 9825171226 / +91 9825742848.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#DC2626',
+              redDark: '#B91C1C',
+              redLight: '#FEF2F2',
+              black: '#0F172A',
+              charcoal: '#1E293B',
+              grayLight: '#F8FAFC',
+              blue: '#0284C7',
+              amber: '#F59E0B'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-white text-brand-black antialiased selection:bg-brand-red selection:text-white">
+
+  <!-- 1. TOP NOTIFICATION & HOTLINE BAR -->
+  <div class="bg-brand-black text-white text-xs sm:text-sm py-2 px-4 border-b border-slate-800 relative z-30">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1.5 text-slate-300">
+          <i class="fa-solid fa-location-dot text-brand-red"></i>
+          U11,12 Amar Plaza, Near Linear Bus Station, Bardoli, Surat
+        </span>
+        <span class="hidden md:inline-block text-slate-500">|</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-amber-400 font-semibold text-xs">
+          <i class="fa-solid fa-award"></i> Since 2001 &bull; 25+ Years of Trust
+        </span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="tel:+919825171226" class="hover:text-brand-red font-semibold transition-colors flex items-center gap-1">
+          <i class="fa-solid fa-phone text-brand-red"></i> +91 9825171226
+        </a>
+        <span class="text-slate-600">/</span>
+        <a href="tel:+919825742848" class="hover:text-brand-red font-semibold transition-colors">
+          +91 9825742848
+        </a>
+        <a href="https://wa.me/919825171226?text=Hello%20RAJ%20AUTO%2C%20I%20am%20interested%20in%20Used%20Car%20Deals%20in%20Bardoli." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white px-2.5 py-0.5 rounded text-xs font-bold inline-flex items-center gap-1 transition-colors">
+          <i class="fa-brands fa-whatsapp"></i> Chat
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. MAIN NAVIGATION HEADER -->
+  <header id="mainHeader" class="sticky top-0 z-40 bg-white border-b border-slate-200 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo -->
+        <a href="index.html" class="flex flex-col items-center justify-center group py-1">
+          <span class="inline-flex flex-col items-center leading-none shrink-0"><img src="assets/images/logo.jpg" alt="RAJ AUTO Logo" class="h-11 sm:h-12 w-auto object-contain transition-transform group-hover:scale-105"><span class="text-[9px] sm:text-[10px] font-extrabold tracking-[0.18em] uppercase text-brand-red mt-0">Since 2001</span></span>
+          
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold tracking-wide">
+          <a href="index.html" class="text-brand-red flex items-center gap-1">Home</a>
+          <a href="#deliveries" class="text-slate-800 hover:text-brand-red transition-colors">Deliveries</a>
+          <a href="finance-loans.html" class="text-slate-800 hover:text-brand-red transition-colors">Finance & Loans</a>
+          <a href="insurance.html" class="text-slate-800 hover:text-brand-red transition-colors">Insurance</a>
+          <a href="#achievements" class="text-slate-800 hover:text-brand-red transition-colors">Awards</a>
+          <a href="about.html" class="text-slate-800 hover:text-brand-red transition-colors">About Us</a>
+          <a href="contact.html" class="text-slate-800 hover:text-brand-red transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right Header Action CTAs -->
+        <div class="hidden sm:flex items-center gap-3">
+          <button class="open-sell-car-btn bg-white hover:bg-slate-50 text-slate-900 border border-slate-300 hover:border-brand-red text-xs sm:text-sm font-bold px-4 py-2.5 rounded-lg transition-all flex items-center gap-2">
+            <i class="fa-solid fa-car-side text-brand-red"></i> Sell Your Old Car
+          </button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-lg text-slate-800 hover:bg-slate-100 focus:outline-none" aria-label="Open Mobile Menu">
+          <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE SLIDE-OUT DRAWER -->
+  <div id="mobileBackdrop" class="fixed inset-0 bg-slate-900/60 z-50 hidden transition-opacity"></div>
+  <div id="mobileMenuDrawer" class="fixed inset-y-0 right-0 max-w-xs w-full bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 ease-in-out p-6 flex flex-col justify-between">
+    <div>
+      <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+        <div class="flex flex-col items-start">
+          <span class="inline-flex flex-col items-center leading-none shrink-0"><img src="assets/images/logo.jpg" alt="RAJ AUTO Logo" class="h-9 w-auto"><span class="text-[9px] sm:text-[10px] font-extrabold tracking-[0.18em] uppercase text-brand-red mt-0">Since 2001</span></span>
+          
+        </div>
+        <button id="closeMobileMenuBtn" class="p-2 text-slate-500 hover:text-brand-red">
+          <i class="fa-solid fa-xmark text-2xl"></i>
+        </button>
+      </div>
+      <nav class="mt-6 flex flex-col gap-4 text-base font-semibold">
+        <a href="index.html" class="text-brand-red py-2 border-b border-slate-100 flex items-center justify-between">
+          <span>Home</span>
+          <i class="fa-solid fa-chevron-right text-xs"></i>
+        </a>
+        <a href="#deliveries" onclick="document.getElementById('mobileMenuDrawer').classList.add('translate-x-full'); document.getElementById('mobileBackdrop').classList.add('hidden');" class="text-slate-800 hover:text-brand-red py-2 border-b border-slate-100 flex items-center justify-between">
+          <span class="flex items-center gap-2">
+            Happy Deliveries
+            <span class="bg-amber-500 text-white text-[10px] px-1.5 py-0.5 rounded">Customer Stories</span>
+          </span>
+          <i class="fa-solid fa-chevron-right text-xs"></i>
+        </a>
+        <a href="finance-loans.html" class="text-slate-800 hover:text-brand-red py-2 border-b border-slate-100 flex items-center justify-between">
+          <span>Finance & Loans</span>
+          <i class="fa-solid fa-chevron-right text-xs"></i>
+        </a>
+        <a href="insurance.html" class="text-slate-800 hover:text-brand-red py-2 border-b border-slate-100 flex items-center justify-between">
+          <span>Insurance Partners</span>
+          <i class="fa-solid fa-chevron-right text-xs"></i>
+        </a>
+        <a href="#achievements" onclick="document.getElementById('mobileMenuDrawer').classList.add('translate-x-full'); document.getElementById('mobileBackdrop').classList.add('hidden');" class="text-slate-800 hover:text-brand-red py-2 border-b border-slate-100 flex items-center justify-between">
+          <span>Achievements & Awards</span>
+          <i class="fa-solid fa-chevron-right text-xs"></i>
+        </a>
+        <a href="about.html" class="text-slate-800 hover:text-brand-red py-2 border-b border-slate-100 flex items-center justify-between">
+          <span>About Us</span>
+          <i class="fa-solid fa-chevron-right text-xs"></i>
+        </a>
+        <a href="contact.html" class="text-slate-800 hover:text-brand-red py-2 border-b border-slate-100 flex items-center justify-between">
+          <span>Contact & Showroom</span>
+          <i class="fa-solid fa-chevron-right text-xs"></i>
+        </a>
+      </nav>
+      <div class="mt-6 flex flex-col gap-2">
+        <button class="open-sell-car-btn w-full bg-slate-900 text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2">
+          <i class="fa-solid fa-car text-brand-red"></i> Sell / Exchange Old Car
+        </button>
+      </div>
+    </div>
+    <div class="pt-6 border-t border-slate-200 text-xs text-slate-600">
+      <p class="font-bold text-slate-900 mb-1">Amar Plaza, Bardoli, Surat</p>
+      <p>Call: +91 9825171226 / 9825742848</p>
+    </div>
+  </div>
+
+  <!-- 3. HERO SECTION WITH FUTURISTIC CAR ANIMATION BACKGROUND -->
+  <section class="relative bg-white pt-10 pb-20 lg:pt-16 lg:pb-28 border-b border-slate-100 overflow-hidden">
+    
+    <!-- FUTURISTIC CAR CANVAS BACKGROUND -->
+    <canvas id="futuristicCarCanvas" class="futuristic-hero-canvas"></canvas>
+
+    <!-- Subtle Ambient Glows -->
+    <div class="absolute -top-20 -left-20 w-96 h-96 bg-red-100/40 rounded-full blur-3xl pointer-events-none -z-0"></div>
+    <div class="absolute top-1/2 right-10 w-96 h-96 bg-sky-100/30 rounded-full blur-3xl pointer-events-none -z-0"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Content -->
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 bg-red-50 border border-red-200 text-brand-red px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-brand-red animate-ping"></span>
+            Since 2001 &bull; 25+ Years of Trust in Bardoli
+          </div>
+          
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-brand-black leading-tight">
+            Next-Gen <span class="text-brand-red">Certified Used Cars</span> & Hassle-Free Financing.
+          </h1>
+          
+          <p class="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
+            Welcome to <strong>RAJ AUTO</strong> (Since 2001), Bardoli. South Gujarat's premier automotive destination delivering verified pre-owned cars, 100% non-accidental guarantee, express documentation, and bundled insurance under one roof.
+          </p>
+
+          <!-- Core Feature Badges -->
+          <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/90 backdrop-blur border border-slate-200 shadow-sm">
+              <i class="fa-solid fa-users-gear text-brand-red text-xl"></i>
+              <div>
+                <p class="text-xs font-black text-slate-900 leading-tight">5,000+ Buyers</p>
+                <p class="text-[11px] text-slate-500">Satisfied Gujarat clients</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/90 backdrop-blur border border-slate-200 shadow-sm">
+              <i class="fa-solid fa-file-shield text-emerald-600 text-xl"></i>
+              <div>
+                <p class="text-xs font-black text-slate-900 leading-tight">Easy Documentation</p>
+                <p class="text-[11px] text-slate-500">Fast paperless loan approval</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/90 backdrop-blur border border-slate-200 shadow-sm col-span-2 sm:col-span-1">
+              <i class="fa-solid fa-shield-check text-sky-600 text-xl"></i>
+              <div>
+                <p class="text-xs font-black text-slate-900 leading-tight">Quality Verified</p>
+                <p class="text-[11px] text-slate-500">Non-accidental guarantee</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero CTAs -->
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="car-deals.html" class="bg-brand-red hover:bg-brand-redDark text-white font-bold px-7 py-3.5 rounded-xl shadow-lg hover:shadow-xl transition-all flex items-center gap-2">
+              <span>Browse Old Car Deals</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="open-sell-car-btn bg-brand-black hover:bg-slate-800 text-white font-bold px-6 py-3.5 rounded-xl shadow-md transition-all flex items-center gap-2">
+              <i class="fa-solid fa-hand-holding-dollar text-amber-400"></i>
+              <span>Sell / Exchange Car</span>
+            </button>
+            <a href="tel:+919825171226" class="bg-white/80 backdrop-blur border border-slate-300 hover:border-slate-400 text-slate-800 font-bold px-5 py-3.5 rounded-xl transition-all flex items-center gap-2">
+              <i class="fa-solid fa-phone text-brand-red"></i>
+              <span>+91 9825171226</span>
+            </a>
+          </div>
+
+          <div class="mt-6 flex items-center gap-3 text-xs text-slate-500 font-medium">
+            <span class="flex items-center gap-1 text-emerald-600 font-bold">
+              <i class="fa-solid fa-circle-check"></i> Spot RTO Transfer
+            </span>
+            <span>•</span>
+            <span class="flex items-center gap-1 text-emerald-600 font-bold">
+              <i class="fa-solid fa-circle-check"></i> Zero Meter Tampering
+            </span>
+            <span>•</span>
+            <span class="flex items-center gap-1 text-emerald-600 font-bold">
+              <i class="fa-solid fa-circle-check"></i> Direct Dealer Trust
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Quick Inventory Finder Box -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-gradient-to-br from-slate-900 to-slate-800 rounded-3xl p-6 sm:p-8 text-white shadow-2xl border border-slate-700">
+            
+            <div class="absolute -top-4 right-6 bg-brand-red text-white text-xs font-black px-4 py-1.5 rounded-full shadow-lg uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-solid fa-fire"></i> Verified Pre-Owned
+            </div>
+
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-12 h-12 rounded-xl bg-brand-red/20 border border-brand-red/40 flex items-center justify-center text-brand-red text-2xl font-bold">
+                <i class="fa-solid fa-car-rear"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-white">Find Your Ideal Car</h3>
+                <p class="text-xs text-slate-400">Bardoli, Surat & South Gujarat Stock</p>
+              </div>
+            </div>
+
+            <form action="car-deals.html" method="GET" class="space-y-4">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Category</label>
+                <div class="grid grid-cols-3 gap-2">
+                  <label class="cursor-pointer">
+                    <input type="radio" name="type" value="used" checked class="peer sr-only">
+                    <div class="p-2.5 rounded-lg border border-slate-600 bg-slate-800/50 text-center text-xs font-bold peer-checked:border-brand-red peer-checked:bg-brand-red/20 peer-checked:text-white transition-all">
+                      Used Cars
+                    </div>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="type" value="suv" class="peer sr-only">
+                    <div class="p-2.5 rounded-lg border border-slate-600 bg-slate-800/50 text-center text-xs font-bold peer-checked:border-brand-red peer-checked:bg-brand-red/20 peer-checked:text-white transition-all">
+                      SUVs & 4x4
+                    </div>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="type" value="commercial" class="peer sr-only">
+                    <div class="p-2.5 rounded-lg border border-slate-600 bg-slate-800/50 text-center text-xs font-bold peer-checked:border-brand-red peer-checked:bg-brand-red/20 peer-checked:text-white transition-all">
+                      Commercial
+                    </div>
+                  </label>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1.5">Budget</label>
+                  <select class="w-full bg-slate-800 border border-slate-600 text-white rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+                    <option value="">Any Budget</option>
+                    <option value="under-4">Under ₹4 Lakhs</option>
+                    <option value="4-8">₹4 to ₹8 Lakhs</option>
+                    <option value="8-15">₹8 to ₹15 Lakhs</option>
+                    <option value="15-plus">Above ₹15 Lakhs</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-300 mb-1.5">Fuel</label>
+                  <select class="w-full bg-slate-800 border border-slate-600 text-white rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+                    <option value="">Petrol / Diesel / CNG</option>
+                    <option value="petrol">Petrol</option>
+                    <option value="diesel">Diesel</option>
+                    <option value="cng">CNG (Economical)</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="w-full bg-brand-red hover:bg-brand-redDark text-white font-bold py-3.5 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Search Available Inventory</span>
+              </button>
+            </form>
+
+            <div class="mt-4 pt-4 border-t border-slate-700 flex items-center justify-between text-xs text-slate-400">
+              <span>Looking to finance?</span>
+              <a href="finance-loans.html" class="text-brand-red font-bold hover:underline">Easy Loan Options &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PROMINENT COMPANY ACHIEVEMENTS & STATISTICS -->
+  <section id="achievements-stats" class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 sm:-mt-12 mb-6">
+    <div class="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl border border-slate-200/90">
+      
+      <!-- Top header strip -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+        <div>
+          <span class="text-brand-red font-extrabold text-xs uppercase tracking-widest bg-red-50 border border-red-200/70 px-3 py-1 rounded-full inline-flex items-center gap-1.5">
+            <i class="fa-solid fa-trophy text-amber-500"></i> RAJ AUTO Milestones
+          </span>
+          <h3 class="text-2xl sm:text-3xl font-black text-brand-black mt-2 tracking-tight">Company Achievements &amp; Local Heritage</h3>
+        </div>
+        <div class="inline-flex items-center gap-2 bg-brand-black text-white text-xs font-bold px-4 py-2 rounded-full self-start md:self-auto shadow-md">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Since 2001 &bull; Amar Plaza, Bardoli</span>
+        </div>
+      </div>
+
+      <!-- 3 Key Achievements Counters Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6">
+        
+        <!-- Achievement 1: ?100+ Crore -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-gradient-to-br from-slate-50 via-white to-red-50/20 border border-slate-200/80 hover:border-brand-red hover:shadow-xl transition-all group relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-24 h-24 bg-red-100/30 rounded-bl-full pointer-events-none group-hover:scale-110 transition-transform"></div>
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-13 h-13 p-3 rounded-2xl bg-red-100/70 text-brand-red text-2xl font-bold flex items-center justify-center shadow-sm group-hover:bg-brand-red group-hover:text-white transition-all">
+              <i class="fa-solid fa-indian-rupee-sign"></i>
+            </div>
+            <span class="text-[11px] font-extrabold text-brand-red bg-red-50 border border-red-200/60 px-3 py-1 rounded-full uppercase tracking-wider">
+              Financial Scale
+            </span>
+          </div>
+          <div class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-black tracking-tight group-hover:text-brand-red transition-colors">
+            ₹100+ Crore
+          </div>
+          <h4 class="text-base sm:text-lg font-extrabold text-slate-900 mt-2">
+            Loans Disbursed
+          </h4>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+            Fast-track car &amp; commercial vehicle financing facilitated across South Gujarat with leading private &amp; nationalized banks.
+          </p>
+        </div>
+
+        <!-- Achievement 2: 25+ Years -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-gradient-to-br from-slate-50 via-white to-amber-50/20 border border-slate-200/80 hover:border-amber-500 hover:shadow-xl transition-all group relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-24 h-24 bg-amber-100/30 rounded-bl-full pointer-events-none group-hover:scale-110 transition-transform"></div>
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-13 h-13 p-3 rounded-2xl bg-amber-100/70 text-amber-600 text-2xl font-bold flex items-center justify-center shadow-sm group-hover:bg-amber-500 group-hover:text-white transition-all">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+            </div>
+            <span class="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200/60 px-3 py-1 rounded-full uppercase tracking-wider">
+              Local Heritage
+            </span>
+          </div>
+          <div class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-black tracking-tight group-hover:text-amber-600 transition-colors">
+            25+ Years
+          </div>
+          <h4 class="text-base sm:text-lg font-extrabold text-slate-900 mt-2">
+            Trusted Presence in Bardoli
+          </h4>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+            Established at Amar Plaza, proudly serving generations of vehicle buyers, commercial fleets, and families.
+          </p>
+        </div>
+
+        <!-- Achievement 3: Since 2001 -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-gradient-to-br from-slate-50 via-white to-emerald-50/20 border border-slate-200/80 hover:border-emerald-500 hover:shadow-xl transition-all group relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-24 h-24 bg-emerald-100/30 rounded-bl-full pointer-events-none group-hover:scale-110 transition-transform"></div>
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-13 h-13 p-3 rounded-2xl bg-emerald-100/70 text-emerald-600 text-2xl font-bold flex items-center justify-center shadow-sm group-hover:bg-emerald-600 group-hover:text-white transition-all">
+              <i class="fa-solid fa-handshake"></i>
+            </div>
+            <span class="text-[11px] font-extrabold text-emerald-700 bg-emerald-50 border border-emerald-200/60 px-3 py-1 rounded-full uppercase tracking-wider">
+              Since 2001
+            </span>
+          </div>
+          <div class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-black tracking-tight group-hover:text-emerald-600 transition-colors">
+            Since 2001
+          </div>
+          <h4 class="text-base sm:text-lg font-extrabold text-slate-900 mt-2">
+            Serving Customers with Trust
+          </h4>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+            Unbroken commitment to non-accidental vehicles, express RTO transfers, fair valuations, and cashless insurance support.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. COMPANY OVERVIEW & 5,000+ CUSTOMER MILESTONE SHOWCASE -->
+  <section class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-brand-red font-bold text-xs uppercase tracking-widest bg-red-100 px-3 py-1 rounded-full">Company Overview</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-brand-black mt-2">South Gujarat's Most Trusted Automotive Hub</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">Serving over 5,000 satisfied car owners and business transporters with total honesty, zero-hassle documentation, and instant loan approvals.</p>
+      </div>
+
+      <!-- 4 Pillars of Excellence Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Metric 1 -->
+        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-brand-red transition-all shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-brand-red flex items-center justify-center text-2xl font-bold mb-4">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <p class="text-3xl font-black text-brand-black">5,000+</p>
+          <h4 class="text-base font-bold text-slate-900 mt-1">Happy Customers</h4>
+          <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+            Delivering dream vehicles to families, farmers, and commercial fleet owners across Bardoli, Surat, Navsari, and Valsad.
+          </p>
+        </div>
+
+        <!-- Metric 2 -->
+        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-brand-red transition-all shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-2xl font-bold mb-4">
+            <i class="fa-solid fa-file-circle-check"></i>
+          </div>
+          <p class="text-3xl font-black text-brand-black">Easy Documentation</p>
+          <h4 class="text-base font-bold text-slate-900 mt-1">Hassle-Free Processing</h4>
+          <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+            Paperless digital processing, minimum KYC documents, and dedicated executives to handle the complete RTO transfer legally.
+          </p>
+        </div>
+
+        <!-- Metric 3 -->
+        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-brand-red transition-all shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl font-bold mb-4">
+            <i class="fa-solid fa-shield-check"></i>
+          </div>
+          <p class="text-3xl font-black text-brand-black">Certified Quality</p>
+          <h4 class="text-base font-bold text-slate-900 mt-1">100% Inspected</h4>
+          <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+            Rigorous mechanical, structural, and legal verification. 100% Non-Accidental Guarantee and zero meter tampering.
+          </p>
+        </div>
+
+        <!-- Metric 4 -->
+        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-brand-red transition-all shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl font-bold mb-4">
+            <i class="fa-solid fa-handshake"></i>
+          </div>
+          <p class="text-3xl font-black text-brand-black">Direct Dealings</p>
+          <h4 class="text-base font-bold text-slate-900 mt-1">Zero Middlemen</h4>
+          <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+            Transparent pricing without agent commissions. Direct interaction with company leadership at our Amar Plaza showroom.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Additional Company Highlights Banner -->
+      <div class="mt-8 bg-brand-black rounded-3xl p-8 sm:p-10 text-white grid grid-cols-1 md:grid-cols-3 gap-6 items-center border border-slate-800">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-brand-red/20 text-brand-red flex items-center justify-center text-xl font-bold">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <div>
+            <h5 class="text-sm font-bold text-white">Same-Day Delivery</h5>
+            <p class="text-xs text-slate-400">Spot payment & fast handover</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-brand-red/20 text-brand-red flex items-center justify-center text-xl font-bold">
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+          </div>
+          <div>
+            <h5 class="text-sm font-bold text-white">₹100+ Crore Loans Disbursed</h5>
+            <p class="text-xs text-slate-400">Lowest interest from top banks</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-brand-red/20 text-brand-red flex items-center justify-center text-xl font-bold">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div>
+            <h5 class="text-sm font-bold text-white">25+ Years in Bardoli (Since 2001)</h5>
+            <p class="text-xs text-slate-400">Near Linear Bus Station, Amar Plaza</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. HAPPY DELIVERIES & DELIVERY HIGHLIGHT VIDEO (Social Proof & Trust Showcase) -->
+  <section id="deliveries" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- PUNCHY TAGLINE & SECTION HEADER -->
+      <div class="text-center max-w-4xl mx-auto mb-12">
+        <div class="inline-flex items-center gap-2 bg-red-50 border border-red-200 text-brand-red px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4 shadow-sm">
+          <i class="fa-solid fa-key text-amber-500"></i> Every Key Handover Tells a Story
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-black text-brand-black tracking-tight leading-tight">
+          Driven by Trust. <span class="text-brand-red">Delivered with Passion.</span>
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-3 max-w-2xl mx-auto leading-relaxed">
+          Celebrating over 5,000 happy vehicle deliveries across Bardoli, Surat, Navsari, and South Gujarat. At RAJ AUTO, every handover is a celebrated milestone of trust, spot financing, and seamless legal transfer.
+        </p>
+      </div>
+
+      <!-- HAPPY DELIVERIES (Clean Customer Photos & Reviews) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 lg:gap-7 max-w-7xl mx-auto">
+        
+        <!-- Delivery Card 1: Kia Seltos Handover with RAJ AUTO Key -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:border-brand-red hover:shadow-md transition-all flex flex-col justify-between">
+          <div class="relative overflow-hidden h-72 sm:h-80 bg-slate-900">
+            <img src="assets/images/deliveries/delivery-byd-customer.webp" alt="Naranbhai Suthar receiving his BYD Sealion 7 from RAJ AUTO" class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105">
+            <div class="absolute top-3 left-3">
+              <span class="delivered-badge text-[11px] font-extrabold px-3 py-1 rounded-full flex items-center gap-1.5 shadow-md">
+                <i class="fa-solid fa-circle-check"></i> BYD Sealion 7 Delivered
+              </span>
+            </div>
+          </div>
+          <div class="p-5 flex flex-col justify-between flex-1">
+            <div>
+              <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote class="text-xs sm:text-sm text-slate-700 italic leading-relaxed">
+                "A wonderful experience from start to finish. Thank you, RAJ AUTO, for making our BYD Sealion 7 handover so smooth!"
+              </blockquote>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="flex flex-col"><span class="font-bold text-slate-900">Naranbhai Suthar</span><span class="text-[11px] text-slate-500 mt-0.5">BYD Sealion 7</span></span>
+              <span class="text-slate-500 flex items-center gap-1"><i class="fa-solid fa-location-dot text-brand-red text-[11px]"></i> Bardoli</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Delivery Card 2: BYD Electric Car Handover -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:border-brand-red hover:shadow-md transition-all flex flex-col justify-between">
+          <div class="relative overflow-hidden h-72 sm:h-80 bg-slate-900">
+            <img src="assets/images/deliveries/delivery-toyota-fortuner.jpg" alt="Jagdishbhai Patel receiving his Toyota Fortuner" class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105">
+            <div class="absolute top-3 left-3">
+              <span class="delivered-badge text-[11px] font-extrabold px-3 py-1 rounded-full flex items-center gap-1.5 shadow-md">
+                <i class="fa-solid fa-circle-check"></i> Fortuner Delivered
+              </span>
+            </div>
+          </div>
+          <div class="p-5 flex flex-col justify-between flex-1">
+            <div>
+              <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote class="text-xs sm:text-sm text-slate-700 italic leading-relaxed">
+                "The entire process was smooth and the handover was memorable. Thank you, RAJ AUTO, for our Fortuner!"
+              </blockquote>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="flex flex-col"><span class="font-bold text-slate-900">Jagdishbhai Patel</span><span class="text-[11px] text-slate-500 mt-0.5">Toyota Fortuner</span></span>
+              <span class="text-slate-500 flex items-center gap-1"><i class="fa-solid fa-location-dot text-brand-red text-[11px]"></i> Surat</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Delivery Card 3: Tata Commercial Trucks Fleet -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:border-brand-red hover:shadow-md transition-all flex flex-col justify-between">
+          <div class="relative overflow-hidden h-72 sm:h-80 bg-slate-900">
+            <img src="assets/images/deliveries/delivery-toyota-hyryder.jpg" alt="Pramodbhai Patel receiving his Toyota Legender" class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105">
+            <div class="absolute top-3 left-3">
+              <span class="delivered-badge text-[11px] font-extrabold px-3 py-1 rounded-full flex items-center gap-1.5 shadow-md">
+                <i class="fa-solid fa-circle-check"></i> Legender Delivered
+              </span>
+            </div>
+          </div>
+          <div class="p-5 flex flex-col justify-between flex-1">
+            <div>
+              <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote class="text-xs sm:text-sm text-slate-700 italic leading-relaxed">
+                "A special moment made even better by a hassle-free delivery. Thank you, RAJ AUTO, for our Legender!"
+              </blockquote>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="flex flex-col"><span class="font-bold text-slate-900">Pramodbhai Patel</span><span class="text-[11px] text-slate-500 mt-0.5">Toyota Legender</span></span>
+              <span class="text-slate-500 flex items-center gap-1"><i class="fa-solid fa-location-dot text-brand-red text-[11px]"></i> South Gujarat</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:border-brand-red hover:shadow-md transition-all flex flex-col justify-between">
+          <div class="relative overflow-hidden h-72 sm:h-80 bg-slate-900">
+            <img src="assets/images/deliveries/delivery-hyundai-customer.webp" alt="Roshanbhai Patel receiving his Hyundai Creta" class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105">
+            <div class="absolute top-3 left-3">
+              <span class="delivered-badge text-[11px] font-extrabold px-3 py-1 rounded-full flex items-center gap-1.5 shadow-md">
+                <i class="fa-solid fa-circle-check"></i> Hyundai Creta Delivered
+              </span>
+            </div>
+          </div>
+          <div class="p-5 flex flex-col justify-between flex-1">
+            <div>
+              <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote class="text-xs sm:text-sm text-slate-700 italic leading-relaxed">
+                "A smooth and happy delivery experience. Thank you, RAJ AUTO, for helping us bring home our Creta!"
+              </blockquote>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="flex flex-col"><span class="font-bold text-slate-900">Happy Family</span><span class="text-[11px] text-slate-500 mt-0.5">Hyundai Creta</span></span>
+              <span class="text-slate-500 flex items-center gap-1"><i class="fa-solid fa-location-dot text-brand-red text-[11px]"></i> Bardoli</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CELEBRATORY CALL TO ACTION BANNER -->
+      <div class="mt-14 bg-slate-900 rounded-3xl p-8 sm:p-10 text-white flex flex-col lg:flex-row items-center justify-between gap-6 relative overflow-hidden border border-slate-800">
+        <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-brand-red/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="relative z-10 max-w-2xl">
+          <span class="bg-brand-red text-white text-[11px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Join 5,000+ Happy Owners</span>
+          <h3 class="text-2xl sm:text-3xl font-black mt-3">Ready to Experience Your Own Key Handover Moment?</h3>
+          <p class="text-slate-400 text-sm mt-1">Whether you need certified pre-owned car delivery, brand-new car deals, instant auto loans, or cashless insurance renewal — RAJ AUTO is your trusted partner.</p>
+        </div>
+        <div class="relative z-10 flex flex-wrap items-center gap-4">
+          <a href="contact.html" class="bg-brand-red hover:bg-brand-redDark text-white font-bold px-7 py-3.5 rounded-xl shadow-lg transition-all flex items-center gap-2 text-sm">
+            <i class="fa-solid fa-handshake"></i>
+            <span>Visit Showroom in Bardoli</span>
+          </a>
+          <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20to%20know%20more%20about%20your%20services." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3.5 rounded-xl transition-all flex items-center gap-2 text-sm shadow-md">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Chat on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6. OFFICIAL INSURANCE PARTNERS TRUST WALL (WITH USER-PROVIDED REAL LOGOS) -->
+  <section id="insurance" class="py-16 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-brand-red font-bold text-xs uppercase tracking-widest bg-red-100 px-3 py-1 rounded-full">Authorized Corporate Partners</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-brand-black mt-2">Trusted Insurance Companies</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">Comprehensive vehicle and commercial fleet insurance coverage. Enjoy cashless claims across 500+ network workshops in Gujarat.</p>
+      </div>
+
+      <!-- Real Partner Logos Grid -->
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5">
+        
+        <!-- 1. The New India Assurance -->
+        <div class="partner-logo-container flex flex-col items-center justify-center p-4 bg-white rounded-2xl border border-slate-200 hover:border-brand-red transition-all shadow-sm">
+          <img src="assets/images/partners/new-india.png" alt="The New India Assurance Co. Ltd." class="h-16 w-auto object-contain">
+          <p class="text-[11px] font-bold text-slate-800 mt-2 text-center">New India Assurance</p>
+        </div>
+
+        <!-- 2. TATA AIG Insurance -->
+        <div class="partner-logo-container flex flex-col items-center justify-center p-4 bg-white rounded-2xl border border-slate-200 hover:border-brand-red transition-all shadow-sm">
+          <img src="assets/images/partners/tata-aig.jpg" alt="TATA AIG Insurance" class="h-16 w-auto object-contain">
+          <p class="text-[11px] font-bold text-slate-800 mt-2 text-center">TATA AIG Insurance</p>
+        </div>
+
+        <!-- 3. Royal Sundaram General Insurance -->
+        <div class="partner-logo-container flex flex-col items-center justify-center p-4 bg-white rounded-2xl border border-slate-200 hover:border-brand-red transition-all shadow-sm">
+          <img src="assets/images/partners/royal-sundaram.jpg" alt="Royal Sundaram General Insurance" class="h-14 w-auto object-contain">
+          <p class="text-[11px] font-bold text-slate-800 mt-2 text-center">Royal Sundaram</p>
+        </div>
+
+        <!-- 4. Go Digit General Insurance -->
+        <div class="partner-logo-container flex flex-col items-center justify-center p-4 bg-white rounded-2xl border border-slate-200 hover:border-brand-red transition-all shadow-sm">
+          <img src="assets/images/partners/digit.jpg" alt="Go Digit General Insurance" class="h-14 w-auto object-contain">
+          <p class="text-[11px] font-bold text-slate-800 mt-2 text-center">Go Digit Insurance</p>
+        </div>
+
+        <!-- 5. Bajaj Allianz General Insurance -->
+        <div class="partner-logo-container flex flex-col items-center justify-center p-4 bg-white rounded-2xl border border-slate-200 hover:border-brand-red transition-all shadow-sm">
+          <img src="assets/images/partners/bajaj-allianz.jpg" alt="Bajaj Allianz General Insurance" class="h-14 w-auto object-contain">
+          <p class="text-[11px] font-bold text-slate-800 mt-2 text-center">Bajaj General</p>
+        </div>
+
+        <!-- 6. HDFC ERGO General Insurance -->
+        <div class="partner-logo-container flex flex-col items-center justify-center p-4 bg-white rounded-2xl border border-slate-200 hover:border-brand-red transition-all shadow-sm">
+          <img src="assets/images/partners/hdfc-ergo.svg" alt="HDFC ERGO General Insurance" class="h-14 w-auto object-contain">
+          <p class="text-[11px] font-bold text-slate-800 mt-2 text-center">HDFC ERGO GIC</p>
+        </div>
+
+      </div>
+
+      <!-- Insurance Quick Assistance Box -->
+      <div class="mt-8 p-6 bg-white rounded-2xl border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-brand-red text-white flex items-center justify-center text-xl flex-shrink-0">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div>
+            <h4 class="text-base font-bold text-brand-black">Save up to 40% on Car & Commercial Vehicle Insurance Renewal</h4>
+            <p class="text-xs text-slate-600">Send your RC book and existing policy on WhatsApp for an instant comparison from all 6 insurers.</p>
+          </div>
+        </div>
+        <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20an%20insurance%20quote%20renewal%20for%20my%20vehicle." target="_blank" class="bg-brand-black hover:bg-slate-800 text-white text-xs font-bold px-6 py-3 rounded-xl transition-all flex items-center gap-2 whitespace-nowrap shadow-md">
+          <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
+          <span>WhatsApp Policy Copy</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 7. OUR ACHIEVEMENTS & RECOGNITIONS (Insurance Partner Awards & Certificates) -->
+  <section id="achievements" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="inline-flex items-center gap-1.5 text-brand-red font-bold text-xs uppercase tracking-widest bg-amber-50 border border-amber-200 px-3.5 py-1 rounded-full shadow-sm">
+          <i class="fa-solid fa-trophy text-amber-500"></i> Corporate Honor
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-black text-brand-black mt-2.5">Our Achievements & Recognitions</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base leading-relaxed">
+          Recognized and honored on the national stage by Bajaj Allianz General Insurance.
+        </p>
+      </div>
+
+      <!-- Single Bajaj Allianz Award Showcase (Only 1 photo, clean & simple) -->
+      <div class="max-w-3xl mx-auto">
+        <div class="certificate-card p-5 sm:p-7 flex flex-col md:flex-row items-center gap-6 sm:gap-8 bg-white rounded-2xl border border-amber-300/60 shadow-sm">
+          
+          <!-- Award Stage Photo -->
+          <div class="w-full md:w-1/2 relative overflow-hidden rounded-xl border border-amber-300/40 aspect-[4/3] bg-slate-900 flex-shrink-0 group">
+            <img src="assets/images/awards/award-bajaj-allianz.jpg" alt="Bajaj Allianz Quest to Everest Award Presentation" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-2.5 right-2.5 bg-brand-red text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow">
+              National Honor
+            </div>
+            <div class="absolute bottom-2 left-2 bg-slate-950/80 backdrop-blur text-amber-400 text-[10px] font-bold px-2 py-0.5 rounded border border-amber-500/30">
+              <i class="fa-solid fa-medal mr-1"></i> Stage Recognition
+            </div>
+          </div>
+
+          <!-- Award Info -->
+          <div class="w-full md:w-1/2 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-2.5 pb-3 border-b border-slate-100 mb-3">
+                <img src="assets/images/partners/bajaj-allianz.jpg" alt="Bajaj Allianz Logo" class="h-9 w-auto object-contain">
+                <div>
+                  <p class="text-xs font-bold text-slate-900 leading-tight">Bajaj Allianz</p>
+                  <p class="text-[10px] text-slate-500">General Insurance</p>
+                </div>
+              </div>
+
+              <h3 class="text-xl font-bold text-brand-black leading-snug">
+                "Quest to Everest" Leadership Award
+              </h3>
+              <p class="text-xs font-bold text-brand-red mt-1.5 flex items-center gap-1.5">
+                <i class="fa-solid fa-award"></i> Conferred to: Mistry Kamleshkumar
+              </p>
+              <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
+                Presented on the grand national stage in recognition of premier vehicle insurance underwriting, ethical advisory, and exceptional customer satisfaction across South Gujarat.
+              </p>
+            </div>
+
+            <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="flex items-center gap-1.5 font-bold text-slate-700">
+                <i class="fa-solid fa-circle-check text-emerald-600"></i> Corporate Certificate
+              </span>
+              <span class="bg-amber-50 text-amber-700 border border-amber-200 px-2.5 py-0.5 rounded-full font-bold text-[11px]">
+                Verified Partner
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 8. WHY CHOOSE RAJ AUTO (Bardoli & Surat Trust Factors) -->
+  <section id="why-us" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5">
+          <span class="text-brand-red font-bold text-xs uppercase tracking-widest bg-red-100 px-3 py-1 rounded-full">Local Credibility</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-brand-black mt-3 leading-tight">
+            Why 5,000+ Car Buyers & Businesses Choose RAJ AUTO
+          </h2>
+          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+            Located near the Linear Bus Station in Amar Plaza, Bardoli, RAJ AUTO has built an unshakeable reputation across Surat and South Gujarat for absolute transparency, clean vehicle records, and swift financial closures.
+          </p>
+
+          <div class="mt-6 space-y-4">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-brand-red text-white flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-slate-900">Zero Meter Tampering Policy</h4>
+                <p class="text-xs text-slate-600">We verify ECU logs and service history with authorized brand service stations to guarantee true mileage.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-brand-red text-white flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-slate-900">Guaranteed Clean Legal Titles</h4>
+                <p class="text-xs text-slate-600">We handle the complete RTO transfer process so you drive home without paperwork worries.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-brand-red text-white flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-slate-900">Direct Dealer Contact — No Middlemen</h4>
+                <p class="text-xs text-slate-600">Deal directly with the owners. Call <strong>+91 9825171226</strong> or <strong>+91 9825742848</strong> anytime.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-2 gap-4">
+          <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+            <p class="text-4xl font-black text-brand-red">5,000+</p>
+            <p class="text-sm font-bold text-slate-900 mt-1">Delighted Clients</p>
+            <p class="text-xs text-slate-500 mt-0.5">Across Surat & South Gujarat</p>
+          </div>
+          <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+            <p class="text-4xl font-black text-brand-black">₹100+ Cr</p>
+            <p class="text-sm font-bold text-slate-900 mt-1">Loans Disbursed</p>
+            <p class="text-xs text-slate-500 mt-0.5">Personal & Commercial Vehicles</p>
+          </div>
+          <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+            <p class="text-4xl font-black text-amber-500">6+</p>
+            <p class="text-sm font-bold text-slate-900 mt-1">Insurance Tie-ups</p>
+            <p class="text-xs text-slate-500 mt-0.5">Cashless Claim Garages</p>
+          </div>
+          <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+            <p class="text-4xl font-black text-emerald-600">100%</p>
+            <p class="text-sm font-bold text-slate-900 mt-1">Easy Documentation</p>
+            <p class="text-xs text-slate-500 mt-0.5">Fast Paperless Verification</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 9. SHOWROOM LOCATION & CONTACT PREVIEW (Bardoli, Surat) -->
+  <section id="contact" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-slate-900 rounded-3xl overflow-hidden shadow-2xl border border-slate-800 grid grid-cols-1 lg:grid-cols-12 text-white">
+        
+        <!-- Left Details -->
+        <div class="lg:col-span-6 p-8 sm:p-12 flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 bg-brand-red/20 text-brand-red border border-brand-red/40 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
+              <i class="fa-solid fa-location-dot"></i> Visit Our Office
+            </div>
+            
+            <h3 class="text-3xl font-black text-white">RAJ AUTO — Bardoli</h3>
+            <p class="text-slate-400 text-sm mt-2">Drop in for a vehicle test drive, quick valuation, or instant loan consultation.</p>
+
+            <div class="mt-8 space-y-5 text-sm">
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-map-pin text-brand-red text-lg mt-0.5"></i>
+                <div>
+                  <p class="font-bold text-white">Showroom & Office Address:</p>
+                  <p class="text-slate-300">U11,12 Amar Plaza, Near Linear Bus Station, Bardoli, Surat, Gujarat 394601</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-phone text-brand-red text-lg mt-0.5"></i>
+                <div>
+                  <p class="font-bold text-white">Direct Hotlines:</p>
+                  <div class="flex flex-wrap gap-3 mt-1">
+                    <a href="tel:+919825171226" class="text-brand-red font-bold hover:underline">+91 9825171226</a>
+                    <span class="text-slate-600">|</span>
+                    <a href="tel:+919825742848" class="text-brand-red font-bold hover:underline">+91 9825742848</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-clock text-amber-400 text-lg mt-0.5"></i>
+                <div>
+                  <p class="font-bold text-white">Working Hours:</p>
+                  <p class="text-slate-300">Mon – Sat: 9:30 AM – 8:00 PM (Open)</p>
+                  <p class="text-rose-400 font-bold mt-0.5"><i class="fa-solid fa-door-closed mr-1"></i> Sunday: Closed</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-800 flex flex-wrap items-center gap-3">
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=21.1155543%2C73.1069373" target="_blank" rel="noopener noreferrer" class="bg-brand-red hover:bg-brand-redDark text-white font-bold px-6 py-3 rounded-xl text-xs transition-all flex items-center gap-2 shadow-lg hover:shadow-xl">
+              <i class="fa-solid fa-diamond-turn-right text-base"></i>
+              <span>Get Directions</span>
+            </a>
+            <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20to%20visit%20your%20office%20in%20Amar%20Plaza%20Bardoli." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-5 py-3 rounded-xl text-xs transition-all flex items-center gap-2">
+              <i class="fa-brands fa-whatsapp text-base"></i> Book on WhatsApp
+            </a>
+            <a href="contact.html" class="bg-slate-800 hover:bg-slate-700 text-white font-bold px-5 py-3 rounded-xl text-xs border border-slate-700 transition-all">
+              Full Contact Page &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Embedded Google Map -->
+        <div class="lg:col-span-6 min-h-[360px] bg-slate-800 relative group overflow-hidden">
+          <iframe 
+            src="https://maps.google.com/maps?q=21.1155543%2C73.1069373&amp;z=18&amp;output=embed" 
+            class="w-full h-full min-h-[380px] border-0" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="RAJ AUTO Bardoli Location Pin Map">
+          </iframe>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=21.1155543%2C73.1069373" target="_blank" rel="noopener noreferrer" class="absolute bottom-4 left-4 right-4 sm:right-auto bg-slate-900/95 hover:bg-brand-red text-white backdrop-blur px-4 py-2.5 rounded-xl text-xs font-bold border border-slate-700 hover:border-brand-red transition-all flex items-center justify-between sm:justify-start gap-2 shadow-xl">
+            <span class="flex items-center gap-2"><i class="fa-solid fa-diamond-turn-right text-amber-400"></i> RAJ AUTO Showroom &bull; Get Directions</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 9. MAIN FOOTER -->
+  <footer class="bg-brand-black text-white pt-16 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Brand Info -->
+        <div class="lg:col-span-2">
+          <a href="index.html" class="inline-flex flex-col items-start mb-4 group">
+            <div class="bg-white p-1.5 rounded-md inline-block">
+              <span class="inline-flex flex-col items-center leading-none shrink-0"><img src="assets/images/logo.jpg" alt="RAJ AUTO Logo" class="h-11 w-auto"><span class="text-[9px] sm:text-[10px] font-extrabold tracking-[0.18em] uppercase text-brand-red mt-0">Since 2001</span></span>
+            </div>
+            
+          </a>
+          <p class="text-slate-400 text-xs sm:text-sm leading-relaxed max-w-sm">
+            RAJ AUTO (Since 2001) is South Gujarat's premier automotive destination for Certified Pre-Owned Cars, Easy Auto Financing with minimal documentation, and Multi-Brand Insurance with 5,000+ satisfied clients.
+          </p>
+          <div class="mt-5 flex items-center gap-3 text-sm">
+            <span class="text-xs font-bold text-slate-300">Call Us:</span>
+            <a href="tel:+919825171226" class="text-brand-red font-bold hover:underline">+91 9825171226</a>
+            <span class="text-slate-600">/</span>
+            <a href="tel:+919825742848" class="text-brand-red font-bold hover:underline">+91 9825742848</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Quick Navigation</h4>
+          <ul class="space-y-2.5 text-xs text-slate-400 font-medium">
+            <li><a href="index.html" class="hover:text-brand-red transition-colors">Home</a></li>
+            <li><a href="#deliveries" class="hover:text-brand-red transition-colors">Happy Deliveries</a></li>
+            <li><a href="car-deals.html" class="hover:text-brand-red transition-colors">Certified Old Car Deals</a></li>
+            <li><a href="finance-loans.html" class="hover:text-brand-red transition-colors">Used Car & Auto Loans</a></li>
+            <li><a href="insurance.html" class="hover:text-brand-red transition-colors">Insurance Partners</a></li>
+            <li><a href="#achievements" class="hover:text-brand-red transition-colors">Achievements & Awards</a></li>
+            <li><a href="about.html" class="hover:text-brand-red transition-colors">About Us</a></li>
+            <li><a href="contact.html" class="hover:text-brand-red transition-colors">Showroom Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Core Services -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Our Services</h4>
+          <ul class="space-y-2.5 text-xs text-slate-400 font-medium">
+            <li><a href="car-deals.html" class="hover:text-brand-red transition-colors">Certified Quality Verification</a></li>
+            <li><button class="open-sell-car-btn text-left hover:text-brand-red transition-colors">Sell / Exchange Your Car</button></li>
+            <li><a href="finance-loans.html" class="hover:text-brand-red transition-colors">Easy Document Loans</a></li>
+            <li><a href="finance-loans.html" class="hover:text-brand-red transition-colors">Commercial Equipment Loans</a></li>
+            <li><a href="insurance.html" class="hover:text-brand-red transition-colors">Cashless Car Insurance</a></li>
+            <li><a href="contact.html" class="hover:text-brand-red transition-colors">Express RC Transfer Support</a></li>
+          </ul>
+        </div>
+
+        <!-- Showroom Location -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Bardoli Office</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            <strong>RAJ AUTO (Since 2001)</strong><br>
+            U11,12 Amar Plaza,<br>
+            Near Linear Bus Station,<br>
+            Bardoli, Surat, Gujarat 394601
+          </p>
+          <div class="mt-4 pt-3 border-t border-slate-800 text-[11px] text-slate-400">
+            <p class="text-emerald-400 font-semibold"><i class="fa-solid fa-clock"></i> Mon – Sat: 9:30 AM – 8:00 PM</p>
+            <p class="text-rose-400 font-bold mt-0.5"><i class="fa-solid fa-door-closed"></i> Sunday: Closed</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; 2026 RAJ AUTO (Since 2001). All Rights Reserved. Designed for South Gujarat Market.</p>
+        <p class="flex items-center gap-4">
+          <span>Near Linear Bus Station, Amar Plaza, Bardoli</span>
+          <span>•</span>
+          <a href="tel:+919825171226" class="hover:text-white">+91 9825171226</a>
+          <span>•</span>
+          <a href="tel:+919825742848" class="hover:text-white">+91 9825742848</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 10. FLOATING WHATSAPP BUTTON WITH POPUP SELECTOR -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <div id="waFloatingPopup" class="hidden mb-3 w-72 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden text-slate-800 transition-all">
+      <div class="bg-emerald-600 p-4 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center text-lg">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <div>
+            <p class="font-bold text-sm leading-tight">Chat with RAJ AUTO</p>
+            <p class="text-[11px] text-emerald-100 flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-green-300"></span> Typically replies in 5 mins
+            </p>
+          </div>
+        </div>
+        <button id="closeWaPopup" class="text-white/80 hover:text-white p-1">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="p-3 space-y-1.5 text-xs font-semibold">
+        <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20am%20interested%20in%20browsing%20Used%20Car%20Deals%20in%20Bardoli." target="_blank" class="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-50 text-slate-700 hover:text-brand-red transition-all">
+          <i class="fa-solid fa-car text-brand-red"></i>
+          <span>Inquire About Used Cars</span>
+        </a>
+        <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20to%20check%20Loan%20Eligibility%20and%20easy%20documentation." target="_blank" class="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-50 text-slate-700 hover:text-brand-red transition-all">
+          <i class="fa-solid fa-file-invoice text-amber-500"></i>
+          <span>Check Loan Eligibility</span>
+        </a>
+        <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20to%20get%20an%20Insurance%20Quote%20for%20my%20vehicle." target="_blank" class="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-50 text-slate-700 hover:text-brand-red transition-all">
+          <i class="fa-solid fa-shield text-blue-600"></i>
+          <span>Request Insurance Quote</span>
+        </a>
+        <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20to%20sell%20my%20car%20in%20Bardoli%20Surat." target="_blank" class="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-50 text-slate-700 hover:text-brand-red transition-all">
+          <i class="fa-solid fa-hand-holding-dollar text-emerald-600"></i>
+          <span>Sell / Exchange My Car</span>
+        </a>
+      </div>
+
+      <div class="bg-slate-50 px-4 py-2.5 border-t border-slate-100 flex justify-between items-center text-[11px] text-slate-500">
+        <span>Hotlines:</span>
+        <span class="font-bold text-slate-800">+91 9825171226 / 9825742848</span>
+      </div>
+    </div>
+
+    <!-- Trigger Button -->
+    <button id="waFloatingTrigger" class="whatsapp-float-btn w-14 h-14 bg-emerald-600 hover:bg-emerald-500 text-white rounded-full flex items-center justify-center text-2xl shadow-2xl transition-transform hover:scale-105" aria-label="WhatsApp Chat">
+      <i class="fa-brands fa-whatsapp"></i>
+    </button>
+  </div>
+
+  <!-- 11. "SELL / EXCHANGE OLD CAR" VALUATION MODAL -->
+  <div id="sellCarModal" class="fixed inset-0 z-50 modal-backdrop hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative max-h-[90vh] overflow-y-auto">
+      <button id="closeSellCarModalBtn" class="absolute top-5 right-5 text-slate-400 hover:text-slate-800 p-2">
+        <i class="fa-solid fa-xmark text-xl"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-12 h-12 rounded-xl bg-brand-red text-white flex items-center justify-center text-xl">
+          <i class="fa-solid fa-hand-holding-dollar"></i>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold text-brand-black">Sell / Exchange Your Car</h3>
+          <p class="text-xs text-slate-500">Get Highest Valuation in Bardoli & Surat</p>
+        </div>
+      </div>
+
+      <form id="sellCarForm" class="space-y-4">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Make / Brand *</label>
+            <input type="text" id="sellBrand" required placeholder="e.g. Hyundai, Toyota" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Model & Variant *</label>
+            <input type="text" id="sellModel" required placeholder="e.g. Creta SX, Fortuner" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Year *</label>
+            <input type="number" id="sellYear" required min="2005" max="2026" placeholder="2020" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">KM Driven *</label>
+            <input type="number" id="sellKm" required placeholder="45000" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Fuel *</label>
+            <select id="sellFuel" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+              <option value="Petrol">Petrol</option>
+              <option value="Diesel">Diesel</option>
+              <option value="CNG">CNG</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Expected Price (₹)</label>
+            <input type="text" id="sellPrice" placeholder="e.g. 6,50,000" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Your Mobile Number *</label>
+            <input type="tel" id="sellPhone" required placeholder="+91 98XXX XXXXX" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+          </div>
+        </div>
+
+        <button type="submit" class="w-full bg-brand-red hover:bg-brand-redDark text-white font-bold py-3 rounded-xl transition-all shadow-md flex items-center justify-center gap-2 text-sm">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>Send Valuation Details on WhatsApp</span>
+        </button>
+        <p class="text-[11px] text-center text-slate-500">Free physical door-step inspection available in Bardoli, Surat & Navsari region.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 12. "INQUIRE ABOUT CAR" MODAL -->
+  <div id="inquireModal" class="fixed inset-0 z-50 modal-backdrop hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative">
+      <button id="closeInquireModalBtn" class="absolute top-5 right-5 text-slate-400 hover:text-slate-800 p-2">
+        <i class="fa-solid fa-xmark text-xl"></i>
+      </button>
+
+      <div class="mb-4">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-brand-red bg-red-50 px-2.5 py-1 rounded">Book Showroom Visit / Test Drive</span>
+        <h3 id="inquireCarTitle" class="text-xl font-bold text-brand-black mt-1">Vehicle Inquiry</h3>
+        <p class="text-xs text-slate-500">Amar Plaza, Bardoli Showroom</p>
+      </div>
+
+      <form id="carInquireForm" class="space-y-4">
+        <input type="hidden" id="inquireCarInput" value="">
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Your Full Name *</label>
+          <input type="text" id="inquireName" required placeholder="Enter your name" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">WhatsApp / Phone Number *</label>
+          <input type="tel" id="inquirePhone" required placeholder="+91 98XXX XXXXX" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+        </div>
+
+        <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl transition-all shadow-md flex items-center justify-center gap-2 text-sm">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>Send Inquiry to RAJ AUTO Desk</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/futuristic-car.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

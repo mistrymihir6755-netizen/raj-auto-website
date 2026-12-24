@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor & Commercial Insurance Services | RAJ AUTO Bardoli, Surat</title>
+  <meta name="description" content="Integrated motor insurance for used & new cars, commercial trucks in Bardoli, Surat. Partners: New India, Bajaj, Go Digit, HDFC Ergo, TATA AIG, Royal Sundaram. 5000+ satisfied clients.">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#DC2626',
+              redDark: '#B91C1C',
+              redLight: '#FEF2F2',
+              black: '#0F172A',
+              charcoal: '#1E293B',
+              grayLight: '#F8FAFC',
+              blue: '#0284C7',
+              amber: '#F59E0B'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-white text-brand-black antialiased selection:bg-brand-red selection:text-white">
+
+  <!-- TOP BAR -->
+  <div class="bg-brand-black text-white text-xs sm:text-sm py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1.5 text-slate-300">
+          <i class="fa-solid fa-location-dot text-brand-red"></i>
+          U11,12 Amar Plaza, Near Linear Bus Station, Bardoli, Surat
+        </span>
+        <span class="hidden md:inline-block text-slate-500">|</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-amber-400 font-semibold text-xs">
+          <i class="fa-solid fa-award"></i> Since 2001 &bull; 25+ Years of Trust
+        </span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="tel:+919825171226" class="hover:text-brand-red font-semibold transition-colors flex items-center gap-1">
+          <i class="fa-solid fa-phone text-brand-red"></i> +91 9825171226
+        </a>
+        <span class="text-slate-600">/</span>
+        <a href="tel:+919825742848" class="hover:text-brand-red font-semibold transition-colors">
+          +91 9825742848
+        </a>
+        <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20need%20an%20insurance%20quote%20renewal." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white px-2.5 py-0.5 rounded text-xs font-bold inline-flex items-center gap-1 transition-colors">
+          <i class="fa-brands fa-whatsapp"></i> Chat
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAVIGATION -->
+  <header id="mainHeader" class="sticky top-0 z-40 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex flex-col items-center justify-center group py-1">
+          <span class="inline-flex flex-col items-center leading-none shrink-0"><img src="assets/images/logo.jpg" alt="RAJ AUTO Logo" class="h-11 sm:h-12 w-auto object-contain transition-transform group-hover:scale-105"><span class="text-[9px] sm:text-[10px] font-extrabold tracking-[0.18em] uppercase text-brand-red mt-0.5">Since 2001</span></span>
+          
+        </a>
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold tracking-wide">
+          <a href="index.html" class="text-slate-800 hover:text-brand-red transition-colors">Home</a>
+          <a href="finance-loans.html" class="text-slate-800 hover:text-brand-red transition-colors">Finance & Loans</a>
+          <a href="insurance.html" class="text-brand-red flex items-center gap-1">Insurance</a>
+          <a href="about.html" class="text-slate-800 hover:text-brand-red transition-colors">About Us</a>
+          <a href="contact.html" class="text-slate-800 hover:text-brand-red transition-colors">Contact</a>
+        </nav>
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="#quote-form" class="bg-brand-red hover:bg-brand-redDark text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-lg shadow transition-all flex items-center gap-2">
+            <i class="fa-solid fa-file-shield"></i> Get Quote
+          </a>
+        </div>
+        <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-lg text-slate-800 hover:bg-slate-100" aria-label="Open Mobile Menu">
+          <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobileBackdrop" class="fixed inset-0 bg-slate-900/60 z-50 hidden"></div>
+  <div id="mobileMenuDrawer" class="fixed inset-y-0 right-0 max-w-xs w-full bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 ease-in-out p-6 flex flex-col justify-between">
+    <div>
+      <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+        <div class="flex flex-col items-start">
+          <span class="inline-flex flex-col items-center leading-none shrink-0"><img src="assets/images/logo.jpg" alt="RAJ AUTO Logo" class="h-9 w-auto"><span class="text-[9px] sm:text-[10px] font-extrabold tracking-[0.18em] uppercase text-brand-red mt-0.5">Since 2001</span></span>
+          
+        </div>
+        <button id="closeMobileMenuBtn" class="p-2 text-slate-500 hover:text-brand-red"><i class="fa-solid fa-xmark text-2xl"></i></button>
+      </div>
+      <nav class="mt-6 flex flex-col gap-4 text-base font-semibold">
+        <a href="index.html" class="text-slate-800 hover:text-brand-red py-2 border-b border-slate-100">Home</a>
+        <a href="finance-loans.html" class="text-slate-800 hover:text-brand-red py-2 border-b border-slate-100">Finance & Loans</a>
+        <a href="insurance.html" class="text-brand-red py-2 border-b border-slate-100">Insurance Partners</a>
+        <a href="about.html" class="text-slate-800 hover:text-brand-red py-2 border-b border-slate-100">About Us</a>
+        <a href="contact.html" class="text-slate-800 hover:text-brand-red py-2 border-b border-slate-100">Contact</a>
+      </nav>
+    </div>
+    <div class="pt-6 border-t border-slate-200 text-xs text-slate-600">
+      <p class="font-bold text-slate-900">Amar Plaza, Bardoli, Surat</p>
+      <p>Call: +91 9825171226 / 9825742848</p>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="bg-slate-900 text-white py-14 border-b border-slate-800 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-3xl">
+        <span class="bg-brand-red text-white text-[11px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
+          Multi-Brand Authorized Agency
+        </span>
+        <h1 class="text-3xl sm:text-5xl font-black mt-2 text-white">Comprehensive Motor & Commercial Insurance</h1>
+        <p class="text-slate-400 text-sm sm:text-base mt-2 leading-relaxed">
+          Protect your vehicle with instant policy issuance, zero-depreciation riders, and guaranteed cashless claim processing across 500+ certified garages in South Gujarat.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 OFFICIAL PARTNERS BREAKDOWN WITH REAL USER LOGOS -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-3xl font-black text-brand-black">Our 6 Premier Insurance Partners</h2>
+        <p class="text-slate-600 text-sm mt-1">Official corporate tie-ups guaranteeing cashless claim settlements across Gujarat.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Partner 1: The New India Assurance -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 hover:border-brand-red shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="h-20 flex items-center justify-center p-2 mb-4 bg-slate-50 rounded-xl border border-slate-100">
+              <img src="assets/images/partners/new-india.png" alt="The New India Assurance" class="max-h-16 max-w-full object-contain">
+            </div>
+            <h3 class="text-lg font-bold text-brand-black">The New India Assurance Co. Ltd.</h3>
+            <span class="text-[11px] font-semibold text-blue-700 bg-blue-50 px-2 py-0.5 rounded inline-block mt-1 mb-3">Govt. of India Premier</span>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              India's premier public general insurer. Ideal for commercial trucks, agricultural tractors, pickup vehicles, and private cars with pan-India network support.
+            </p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-xs text-slate-400">Cashless Network</span>
+            <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20a%20quote%20from%20New%20India%20Assurance." target="_blank" class="text-xs font-bold text-brand-red hover:underline">Get Quote &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Partner 2: TATA AIG Insurance -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 hover:border-brand-red shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="h-20 flex items-center justify-center p-2 mb-4 bg-slate-50 rounded-xl border border-slate-100">
+              <img src="assets/images/partners/tata-aig.jpg" alt="TATA AIG Insurance" class="max-h-16 max-w-full object-contain">
+            </div>
+            <h3 class="text-lg font-bold text-brand-black">TATA AIG General Insurance</h3>
+            <span class="text-[11px] font-semibold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded inline-block mt-1 mb-3">With You Always</span>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              Backed by the legendary Tata heritage. Premium comprehensive motor coverage with Return-to-Invoice covers, engine protector, and 24x7 highway towing assistance.
+            </p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-xs text-slate-400">24x7 Roadside Support</span>
+            <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20a%20quote%20from%20TATA%20AIG." target="_blank" class="text-xs font-bold text-brand-red hover:underline">Get Quote &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Partner 3: Royal Sundaram General Insurance -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 hover:border-brand-red shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="h-20 flex items-center justify-center p-2 mb-4 bg-slate-50 rounded-xl border border-slate-100">
+              <img src="assets/images/partners/royal-sundaram.jpg" alt="Royal Sundaram General Insurance" class="max-h-14 max-w-full object-contain">
+            </div>
+            <h3 class="text-lg font-bold text-brand-black">Royal Sundaram General Insurance</h3>
+            <span class="text-[11px] font-semibold text-purple-700 bg-purple-50 px-2 py-0.5 rounded inline-block mt-1 mb-3">Commercial Specialist</span>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              Exceptional commercial vehicle, taxi, bus, and truck insurance solutions with high liability limits, personal accident protection, and prompt claim surveyors.
+            </p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-xs text-slate-400">Commercial Ready</span>
+            <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20a%20quote%20from%20Royal%20Sundaram." target="_blank" class="text-xs font-bold text-brand-red hover:underline">Get Quote &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Partner 4: Go Digit General Insurance -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 hover:border-brand-red shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="h-20 flex items-center justify-center p-2 mb-4 bg-slate-50 rounded-xl border border-slate-100">
+              <img src="assets/images/partners/digit.jpg" alt="Go Digit General Insurance" class="max-h-14 max-w-full object-contain">
+            </div>
+            <h3 class="text-lg font-bold text-brand-black">Go Digit General Insurance</h3>
+            <span class="text-[11px] font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded inline-block mt-1 mb-3">100% Smartphone Paperless</span>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              Modern digital motor insurance with self-inspection audio/video claim submissions right from your phone. Zero paperwork hassle and transparent IDV selection.
+            </p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-xs text-slate-400">Fast Video Claims</span>
+            <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20a%20quote%20from%20Go%20Digit." target="_blank" class="text-xs font-bold text-brand-red hover:underline">Get Quote &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Partner 5: Bajaj Allianz General Insurance -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 hover:border-brand-red shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="h-20 flex items-center justify-center p-2 mb-4 bg-slate-50 rounded-xl border border-slate-100">
+              <img src="assets/images/partners/bajaj-allianz.jpg" alt="Bajaj Allianz General Insurance" class="max-h-14 max-w-full object-contain">
+            </div>
+            <h3 class="text-lg font-bold text-brand-black">Bajaj General Insurance Ltd</h3>
+            <span class="text-[11px] font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded inline-block mt-1 mb-3">On-The-Spot Claim Settlement</span>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              Pioneering mobile survey and instant claim settlement through DriveSmart. Vast network of authorized cashless garages across South Gujarat.
+            </p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-xs text-slate-400">7,000+ Workshops</span>
+            <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20a%20quote%20from%20Bajaj%20Allianz." target="_blank" class="text-xs font-bold text-brand-red hover:underline">Get Quote &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Partner 6: HDFC ERGO General Insurance -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 hover:border-brand-red shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="h-20 flex items-center justify-center p-2 mb-4 bg-slate-50 rounded-xl border border-slate-100">
+              <img src="assets/images/partners/hdfc-ergo.svg" alt="HDFC ERGO General Insurance" class="max-h-14 max-w-full object-contain">
+            </div>
+            <h3 class="text-lg font-bold text-brand-black">HDFC ERGO GIC Ltd</h3>
+            <span class="text-[11px] font-semibold text-brand-red bg-red-50 px-2 py-0.5 rounded inline-block mt-1 mb-3">Zero-Dep Specialist</span>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              Premium automotive coverage with extensive network cashless workshops in Bardoli, Surat, and across Gujarat. Overnight minor repair promises and emergency fuel assistance.
+            </p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-xs text-slate-400">Top Claim Ratio</span>
+            <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20a%20quote%20from%20HDFC%20ERGO." target="_blank" class="text-xs font-bold text-brand-red hover:underline">Get Quote &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BUNDLED ADVANTAGE & QUOTE FORM -->
+  <section id="quote-form" class="py-16 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-xl grid grid-cols-1 lg:grid-cols-12 gap-10">
+        
+        <div class="lg:col-span-6">
+          <span class="text-brand-red font-bold text-xs uppercase tracking-widest bg-red-100 px-3 py-1 rounded-full">Save Time & Money</span>
+          <h2 class="text-3xl font-black text-brand-black mt-2">Why Bundle Insurance with Your RAJ AUTO Purchase?</h2>
+          <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+            When you purchase a certified used car or finance a vehicle with us, bundling your insurance under one roof eliminates paperwork delays, locks in corporate discount rates, and gives you a single point of contact during any insurance claim.
+          </p>
+
+          <div class="mt-6 space-y-3 text-xs text-slate-700 font-semibold">
+            <p class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> Up to 40% discount on own-damage premium</p>
+            <p class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> Dedicated claim manager assisting you during accidents</p>
+            <p class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> Free policy renewal reminders so you never get fined</p>
+            <p class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> Instant policy copy delivered straight to your WhatsApp</p>
+          </div>
+
+          <div class="mt-8 p-4 rounded-xl bg-slate-100 border border-slate-200 text-xs">
+            <p class="font-bold text-slate-800">Need Immediate Policy Copy?</p>
+            <p class="text-slate-500 mt-0.5">Simply WhatsApp your old RC book and current policy picture to our desk:</p>
+            <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20here%20is%20my%20RC%20and%20policy%20copy%20for%20renewal%20quote." target="_blank" class="text-emerald-700 font-extrabold hover:underline inline-block mt-2">
+              <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp: +91 9925041226 / +91 9825742848
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200">
+          <h3 class="text-xl font-bold text-brand-black mb-1">Request Insurance Premium Quote</h3>
+          <p class="text-xs text-slate-500 mb-6">Receive quotes from all 6 partner insurers within 15 minutes.</p>
+
+          <form onsubmit="event.preventDefault(); const veh = document.getElementById('insVeh').value; const reg = document.getElementById('insReg').value; const phone = document.getElementById('insPhone').value; const msg = `Hello RAJ AUTO! I need an Insurance Quote for:\n• Vehicle: ${veh}\n• Reg Number: ${reg}\n• Phone: ${phone}\nPlease send the best quotes from your partner insurers.`; window.open(`https://wa.me/919825171226?text=${encodeURIComponent(msg)}`, '_blank');" class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Vehicle Make & Model *</label>
+              <input type="text" id="insVeh" required placeholder="e.g. Hyundai Creta, Toyota Fortuner, Bolero Pickup" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Registration No. (RTO) *</label>
+                <input type="text" id="insReg" required placeholder="e.g. GJ-19-XX-XXXX" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Insurance Type</label>
+                <select class="w-full bg-white border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+                  <option>Comprehensive + Zero-Dep</option>
+                  <option>Standard Comprehensive</option>
+                  <option>Third Party Only (TP)</option>
+                  <option>Commercial Fleet Cover</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Your Mobile / WhatsApp Number *</label>
+              <input type="tel" id="insPhone" required placeholder="+91 98XXX XXXXX" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 text-xs focus:border-brand-red focus:outline-none">
+            </div>
+
+            <button type="submit" class="w-full bg-brand-red hover:bg-brand-redDark text-white font-bold py-3.5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2 text-sm">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>Send Details & Compare 6 Quotes</span>
+            </button>
+            <p class="text-[11px] text-center text-slate-500">No pushy sales calls. Direct competitive quotes from authorized agency.</p>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-black text-white pt-12 pb-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; 2026 RAJ AUTO (Since 2001). U11,12 Amar Plaza, Near Linear Bus Station, Bardoli, Surat. | Mon – Sat: 9:30 AM – 8:00 PM | <span class="text-rose-400 font-bold">Sunday: Closed</span></p>
+        <div class="flex items-center gap-4">
+          <a href="tel:+919825171226" class="hover:text-white font-bold">+91 9825171226</a>
+          <span>|</span>
+          <a href="tel:+919825742848" class="hover:text-white font-bold">+91 9825742848</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fixed bottom-6 right-6 z-50">
+    <a href="https://wa.me/919825171226?text=Hi%20RAJ%20AUTO%2C%20I%20want%20to%20inquire%20about%20vehicle%20insurance." target="_blank" class="whatsapp-float-btn w-14 h-14 bg-emerald-600 hover:bg-emerald-500 text-white rounded-full flex items-center justify-center text-2xl shadow-2xl" aria-label="WhatsApp Chat">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
